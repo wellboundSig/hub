@@ -835,6 +835,26 @@
       </a>
     </div>
 
+    <!-- Valet guide -->
+    <div class="announcement-banner">
+      <div class="announcement-banner-title">
+        <svg class="announcement-banner-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"/></svg>
+        How to valet in PointCare
+      </div>
+      <p>Watch the valet guide before you update PointCare. A valet is the full update. Refresh and Renew do a smaller job.</p>
+      <button class="video-toggle" data-video-toggle="valetPlayer" data-show="Watch the valet guide" data-hide="Hide the valet guide">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"/></svg>
+        Watch the valet guide
+      </button>
+      <div class="video-player" id="valetPlayer">
+        <div class="video-player-inner">
+          <video controls preload="none" playsinline>
+            <source src="https://pub-d7fda00c74254211bfe47adcb51427b0.r2.dev/files/valet-guide.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+
     <!-- HCHB MFA Info -->
     <div class="announcement-banner">
       <div class="announcement-banner-title">
@@ -862,7 +882,7 @@
             <span class="authenticator-step-num">Step 2</span>
             Follow the instructions provided by HCHB when you log in to complete setup.
           </div>
-          <button class="video-toggle" id="videoToggle">
+          <button class="video-toggle" id="videoToggle" data-video-toggle="videoPlayer" data-show="Watch video tutorial" data-hide="Hide video tutorial">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"/></svg>
             Watch video tutorial
           </button>
