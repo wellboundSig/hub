@@ -190,7 +190,13 @@ async function main() {
     cache: { cacheLocation: 'localStorage' },
   });
   await msal.initialize();
-  const result = await msal.handleRedirectPromise();
+  let redirectError = null;
+  let result = null;
+  try {
+    result = await msal.handleRedirectPromise();
+  } catch (err) {
+    redirectError = err;
+  }
   if (result?.account) msal.setActiveAccount(result.account);
   const account = msal.getActiveAccount() || msal.getAllAccounts()[0] || null;
   renderPrompts();
@@ -201,14 +207,22 @@ async function main() {
     const current = msal.getActiveAccount() || msal.getAllAccounts()[0];
     if (current) await msal.logoutRedirect({ account: current, postLogoutRedirectUri: redirectUri });
   });
+  show('signedIn', false);
   if (account) {
     showSignedIn(account);
     loadFacilities();
     chooseFacility('');
-  } else {
+    return;
+  }
+  if (redirectError) {
     $('boot').hidden = true;
     show('signedOut', true);
+    setError(authMessage(redirectError));
+    return;
   }
+  $('boot').hidden = false;
+  $('boot').textContent = 'Opening Microsoft sign-in…';
+  await signIn();
 }
 
 main().catch((err) => {

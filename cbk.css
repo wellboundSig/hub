@@ -1,22 +1,24 @@
 /* Caught Being Kind. Flat, soft, and quiet — the icons do the cute part. */
 .cbk {
-  --cbk-ink: #3c3c3c;
-  --cbk-muted: #6f6a74;
+  --cbk-ink: #ffffff;
+  --cbk-muted: rgba(255, 255, 255, 0.88);
   --cbk-line: #ece7f2;
-  --cbk-violet: #6d4aff;
-  --cbk-violet-deep: #5838e0;
-  --cbk-soft: #f4efff;
-  --cbk-field: #ddcffc;
+  --cbk-violet: #5c43d6;
+  --cbk-violet-deep: #4a32b8;
+  --cbk-soft: #f3efff;
+  --cbk-field: #5c43d6;
   --cbk-card: #ffffff;
-  font-family: Outfit, "Segoe UI", sans-serif;
+  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
   position: relative;
   margin: 0 0 28px;
   padding: 22px 18px 18px;
-  color: var(--cbk-ink);
+  color: #fff;
   background: var(--cbk-field);
   border: 0;
   border-radius: 28px;
 }
+
+.cbk [hidden] { display: none !important; }
 
 .cbk-hero {
   display: grid;
@@ -47,8 +49,8 @@
   margin-bottom: 6px;
   padding: 4px 10px;
   border-radius: 999px;
-  background: #fff;
-  color: var(--cbk-violet);
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
   font-size: 13px;
   font-weight: 600;
 }
@@ -59,7 +61,7 @@
   line-height: 1.05;
   font-weight: 700;
   letter-spacing: -0.03em;
-  color: #1f1f1f;
+  color: #fff;
 }
 
 .cbk-lead {
@@ -67,14 +69,14 @@
   font-size: 16px;
   font-weight: 500;
   line-height: 1.45;
-  color: #4e4760;
+  color: rgba(255, 255, 255, 0.9);
 }
 
 .cbk-tag {
   margin: 6px 0 0;
   font-size: 15px;
   font-weight: 600;
-  color: var(--cbk-violet);
+  color: #ffe38a;
 }
 
 .cbk-actions {
@@ -92,9 +94,9 @@
   min-height: 48px;
   padding: 0 18px;
   border-radius: 16px;
-  border: 2px solid var(--cbk-violet-deep);
-  background: var(--cbk-violet);
-  color: #fff;
+  border: 2px solid #fff;
+  background: #fff;
+  color: var(--cbk-violet-deep);
   font-family: inherit;
   font-size: 16px;
   font-weight: 700;
@@ -104,16 +106,16 @@
 
 .cbk-btn img { width: 22px; height: 22px; object-fit: contain; }
 
-.cbk-btn:hover { background: var(--cbk-violet-deep); }
+.cbk-btn:hover { background: #f4f0ff; }
 .cbk-btn:active { transform: translateY(1px); }
 
 .cbk-btn-ghost {
-  background: #fff;
-  color: #3c3c3c;
-  border-color: transparent;
+  background: transparent;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.75);
 }
 
-.cbk-btn-ghost:hover { background: #fafafa; }
+.cbk-btn-ghost:hover { background: rgba(255, 255, 255, 0.12); }
 
 .cbk-btn[disabled] { opacity: 0.55; cursor: wait; }
 
@@ -166,6 +168,7 @@
   display: grid;
   gap: 8px;
   background: #fff;
+  color: #2a2438;
   border: 0;
   border-radius: 18px;
   padding: 14px;
@@ -231,7 +234,7 @@
   padding: 22px 16px;
   text-align: center;
   font-weight: 500;
-  color: #524b63;
+  color: #4e4760;
   background: #fff;
   border-radius: 18px;
 }
@@ -266,7 +269,7 @@
 }
 
 .cbk-step strong { display: block; font-size: 15px; font-weight: 700; color: #1f1f1f; }
-.cbk-step span { display: block; margin-top: 3px; font-size: 14px; font-weight: 500; line-height: 1.4; color: var(--cbk-muted); }
+.cbk-step span { display: block; margin-top: 3px; font-size: 14px; font-weight: 500; line-height: 1.4; color: #5c5670; }
 
 .cbk-about {
   margin-top: 14px;
@@ -294,13 +297,13 @@
 }
 
 .cbk-page {
-  --cbk-field: #ddcffc;
-  --cbk-violet: #6d4aff;
+  --cbk-field: #5c43d6;
+  --cbk-violet: #5c43d6;
   margin: 0;
   min-height: 100vh;
   background: var(--cbk-field);
-  color: #3c3c3c;
-  font-family: Outfit, "Segoe UI", sans-serif;
+  color: #fff;
+  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
 }
 
 .cbk-shell { max-width: 720px; margin: 0 auto; padding: 28px 16px 64px; }
@@ -309,7 +312,7 @@
 .cbk-back {
   display: inline-flex;
   margin-bottom: 14px;
-  color: var(--cbk-violet);
+  color: #fff;
   font-weight: 600;
   text-decoration: none;
 }
@@ -331,7 +334,7 @@
   border: 2px solid #e5e5e5;
   border-radius: 14px;
   padding: 12px;
-  font: 500 16px/1.45 Outfit, "Segoe UI", sans-serif;
+  font: 500 16px/1.45 "Plus Jakarta Sans", "Segoe UI", sans-serif;
   color: #1f1f1f;
   background: #fff;
 }
@@ -354,7 +357,7 @@
   color: #3c3c3c;
   border-radius: 12px;
   padding: 8px 10px;
-  font: 500 14px/1.35 Outfit, "Segoe UI", sans-serif;
+  font: 500 14px/1.35 "Plus Jakarta Sans", "Segoe UI", sans-serif;
   cursor: pointer;
 }
 
@@ -386,7 +389,25 @@
   margin-bottom: 8px;
 }
 
-.cbk-done h2 { font-size: 28px; margin: 0 0 6px; }
+.cbk-done h2 { font-size: 28px; margin: 0 0 6px; color: #1f1f1f; }
+.cbk-done .cbk-lead { color: #4e4760; }
+.cbk-form { color: #2a2438; }
+.cbk-form .cbk-btn,
+.cbk-done .cbk-btn {
+  background: var(--cbk-violet);
+  color: #fff;
+  border-color: var(--cbk-violet-deep);
+}
+.cbk-form .cbk-btn:hover,
+.cbk-done .cbk-btn:hover { background: var(--cbk-violet-deep); }
+.cbk-form .cbk-btn-ghost {
+  background: #fff;
+  color: var(--cbk-violet-deep);
+  border-color: #e4def8;
+}
+.cbk-form .cbk-btn-ghost:hover { background: #f6f3ff; }
+.cbk-form .cbk-kicker { background: #efeaff; color: #5c43d6; }
+.cbk-form .cbk-hint, .cbk-hits .cbk-hint { color: #6f6a74; }
 
 @media (max-width: 640px) {
   .cbk h2 { font-size: 28px; }
