@@ -22,12 +22,12 @@
 .cbk-banner {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 200px;
-  gap: 8px;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 12px;
   align-items: center;
   overflow: hidden;
-  margin-bottom: 14px;
-  padding: 26px 26px 22px;
+  margin-bottom: 16px;
+  padding: 28px 26px 26px;
   border-radius: 28px;
   background: linear-gradient(105deg, #6d28f2 0%, #7c3aed 48%, #6422e6 100%);
   color: #fff;
@@ -46,12 +46,13 @@
 
 .cbk-banner h2 {
   color: #fff;
-  font-size: 40px;
+  font-size: 42px;
   font-weight: 800;
 }
 
 .cbk-banner .cbk-lead {
   max-width: 440px;
+  font-size: 17px;
   color: rgba(255, 255, 255, 0.92);
 }
 
@@ -61,6 +62,8 @@
   background: #fff;
   color: #4c1d95;
   border-color: #fff;
+  border-radius: 999px;
+  padding: 0 20px;
 }
 
 .cbk-banner .cbk-btn:hover { background: #f5f3ff; }
@@ -75,16 +78,19 @@
 
 .cbk-banner-art {
   position: relative;
-  height: 168px;
+  width: 220px;
+  height: 188px;
+  justify-self: end;
 }
 
 .cbk-banner-trophy {
   position: absolute;
-  right: 0;
-  bottom: -8px;
-  width: 168px;
-  height: 168px;
+  right: 4px;
+  top: 50%;
+  width: 156px;
+  height: 156px;
   object-fit: contain;
+  transform: translateY(-48%);
 }
 
 .cbk-sparkle {
@@ -92,11 +98,13 @@
   width: 34px;
   height: 34px;
   object-fit: contain;
+  pointer-events: none;
 }
 
-.cbk-sparkle.s1 { top: 4px; right: 18px; width: 28px; height: 28px; }
-.cbk-sparkle.s2 { top: 36px; left: 8px; width: 30px; height: 30px; }
-.cbk-sparkle.s3 { right: 8px; bottom: 18px; width: 26px; height: 26px; }
+.cbk-sparkle.s1 { top: 2px; right: 28px; width: 30px; height: 30px; }
+.cbk-sparkle.s2 { top: 26px; left: 36px; width: 26px; height: 26px; }
+.cbk-sparkle.s3 { right: 0; bottom: 18px; width: 26px; height: 26px; }
+.cbk-sparkle.s4 { top: 18px; right: 0; width: 22px; height: 22px; }
 
 .cbk-hero {
   display: grid;
@@ -527,15 +535,24 @@
 .cbk-form .cbk-kicker { background: #efeaff; color: #5c43d6; }
 .cbk-form .cbk-hint, .cbk-hits .cbk-hint { color: #6f6a74; }
 
-.cbk-banner h2,
-.cbk-banner .cbk-lead,
-.cbk-banner .cbk-kicker { color: #fff; }
+.cbk .cbk-banner h2 {
+  color: #fff;
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.cbk .cbk-banner .cbk-lead,
+.cbk .cbk-banner .cbk-kicker { color: #fff; }
 
 @media (max-width: 640px) {
   .cbk h2 { font-size: 28px; }
-  .cbk-hero, .cbk-banner { grid-template-columns: 1fr; }
-  .cbk-banner-art { height: 120px; }
-  .cbk-banner-trophy { width: 120px; height: 120px; }
+  .cbk .cbk-banner h2 { font-size: 32px; }
+  .cbk-hero { grid-template-columns: 1fr; }
+  .cbk-banner { grid-template-columns: minmax(0, 1fr) 128px; padding: 22px 16px 20px; }
+  .cbk-banner-art { width: 128px; height: 148px; }
+  .cbk-banner-trophy { width: 112px; height: 112px; }
+  .cbk-sparkle.s2, .cbk-sparkle.s4 { display: none; }
   .cbk-quote { grid-template-columns: auto 1fr; }
   .cbk-quote-mark { display: none; }
   .cbk-steps { grid-template-columns: 1fr; }
