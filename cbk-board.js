@@ -89,6 +89,7 @@
     words.appendChild(el('blockquote', '', quote.text));
     if (quote.authorName) words.appendChild(el('figcaption', '', quote.authorName));
     figure.appendChild(words);
+    figure.appendChild(el('span', 'cbk-quote-mark', '\u201D'));
     slot.appendChild(figure);
   }
 
@@ -97,11 +98,17 @@
     feed.textContent = '';
     renderQuote(data && data.quote);
     if (!events.length) {
-      var empty = el('p', 'cbk-empty');
-      empty.appendChild(glyph('badge'));
-      empty.appendChild(document.createTextNode(mode === 'log'
-        ? 'The log is empty. The first kindness note will land here after it is shared.'
-        : 'The board is ready. The first kindness note will show up here after it is shared.'));
+      var empty = el('div', 'cbk-empty');
+      empty.appendChild(glyph(mode === 'log' ? 'badge' : 'heart'));
+      var copy = el('div');
+      if (mode === 'log') {
+        copy.appendChild(el('strong', '', 'Nothing shared yet'));
+        copy.appendChild(el('span', '', 'The first kindness note will land here after it is shared.'));
+      } else {
+        copy.appendChild(el('strong', '', 'Be the first to share!'));
+        copy.appendChild(el('span', '', 'Your team\u2019s kindness notes will appear here.'));
+      }
+      empty.appendChild(copy);
       feed.appendChild(empty);
       return;
     }

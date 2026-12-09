@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="cbk.css?v=4">
+  <link rel="stylesheet" href="cbk.css?v=5">
   <script>
     (function(){var t=localStorage.getItem("theme")||(window.matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)})();
   </script>
@@ -732,32 +732,34 @@
   <div class="container">
 
     <section class="cbk" id="cbk-root" data-mode="home">
-      <div class="cbk-hero">
-        <div class="cbk-trophy" aria-hidden="true">
-          <img src="cbk-icons/cup.png" alt="">
-        </div>
-        <div>
-          <div class="cbk-kicker">Nursing and Therapy recognition</div>
+      <div class="cbk-banner">
+        <div class="cbk-banner-copy">
+          <div class="cbk-kicker">Nursing &amp; Therapy recognition</div>
           <h2>Caught Being Kind</h2>
-          <p class="cbk-lead">A place to notice the kindness, compassion, teamwork, and support that usually goes unseen.</p>
-          <p class="cbk-tag">See it. Celebrate it. Spread it.</p>
+          <p class="cbk-lead">Celebrate the everyday acts of kindness that often go unseen.</p>
+          <div class="cbk-actions">
+            <a class="cbk-btn" href="kindness.html">
+              <img src="cbk-icons/heart.png" alt="">
+              Share a kindness note
+            </a>
+            <a class="cbk-btn cbk-btn-ghost" id="cbk-view-all" href="kindness-log.html">View all</a>
+          </div>
         </div>
-      </div>
-      <div class="cbk-actions">
-        <a class="cbk-btn" href="kindness.html">
-          <img src="cbk-icons/heart.png" alt="">
-          Submit a kindness event
-        </a>
-        <a class="cbk-btn cbk-btn-ghost" id="cbk-view-all" href="kindness-log.html">View all</a>
+        <div class="cbk-banner-art" aria-hidden="true">
+          <img class="cbk-sparkle s1" src="cbk-icons/star.png" alt="">
+          <img class="cbk-sparkle s2" src="cbk-icons/heart.png" alt="">
+          <img class="cbk-banner-trophy" src="cbk-icons/trophy.png" alt="">
+          <img class="cbk-sparkle s3" src="cbk-icons/heart.png" alt="">
+        </div>
       </div>
       <div id="cbk-quote"></div>
       <div id="cbk-feed" class="cbk-feed">
         <p class="cbk-loading">Loading the latest kindness…</p>
       </div>
       <div class="cbk-steps">
-        <div class="cbk-step"><img src="cbk-icons/cap.png" alt=""><strong>See it</strong><span>A colleague helping, advocating, staying late, or simply being present.</span></div>
-        <div class="cbk-step"><img src="cbk-icons/clipboard.png" alt=""><strong>Write it down</strong><span>A short note is enough. Say what you saw and who deserves it.</span></div>
-        <div class="cbk-step"><img src="cbk-icons/ribbon.png" alt=""><strong>Celebrate it</strong><span>Shared notes land on this board so kindness is something we notice.</span></div>
+        <div class="cbk-step"><span class="cbk-step-num">01</span><img src="cbk-icons/cap.png" alt=""><strong>See it</strong><span>Notice a teammate going the extra mile.</span></div>
+        <div class="cbk-step"><span class="cbk-step-num">02</span><img src="cbk-icons/clipboard.png" alt=""><strong>Write it down</strong><span>Share what happened and who helped.</span></div>
+        <div class="cbk-step"><span class="cbk-step-num">03</span><img src="cbk-icons/ribbon.png" alt=""><strong>Celebrate it</strong><span>Give your teammate a moment to shine.</span></div>
       </div>
       <details class="cbk-about">
         <summary>How Caught Being Kind works</summary>
@@ -977,6 +979,6 @@
 
   <script src="links.js"></script>
   <script src="script.js"></script>
-  <script src="cbk-board.js"></script>
+  <script src="cbk-board.js?v=5"></script>
 </body>
 </html>
