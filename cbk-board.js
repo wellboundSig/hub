@@ -8,7 +8,7 @@
   var mode = root.getAttribute('data-mode') || 'home';
   var limit = mode === 'log' ? 200 : 5;
 
-  var medal = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path stroke-linecap="round" d="M7 6H5a3 3 0 0 0 3 4M17 6h2a3 3 0 0 1-3 4"/></svg>';
+  var icons = ['heart', 'star', 'medal', 'ribbon', 'badge', 'gem', 'flame', 'crown'];
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -37,13 +37,19 @@
     return ((parts[0] || '').charAt(0) + (parts[1] || '').charAt(0)).toUpperCase() || 'K';
   }
 
-  function card(event) {
+  function glyph(name) {
+    var img = document.createElement('img');
+    img.src = 'cbk-icons/' + name + '.png';
+    img.alt = '';
+    return img;
+  }
+
+  function card(event, index) {
     var article = el('article', 'cbk-card');
     var top = el('div', 'cbk-card-top');
     var badge = el('div', 'cbk-medal');
-    badge.innerHTML = medal;
+    badge.appendChild(glyph(icons[index % icons.length]));
     var copy = el('div');
-    copy.appendChild(el('div', 'cbk-kicker', 'Caught Being Kind'));
     copy.appendChild(el('h3', 'cbk-name', event.nurseName || 'A nurse'));
     var meta = el('div', 'cbk-meta');
     if (event.facility) meta.appendChild(el('span', 'cbk-pill', event.facility));
@@ -72,6 +78,7 @@
     var photo = safePhoto(quote.photoUrl);
     if (photo) {
       var img = document.createElement('img');
+      img.className = 'cbk-portrait';
       img.src = photo;
       img.alt = '';
       figure.appendChild(img);
@@ -90,13 +97,16 @@
     feed.textContent = '';
     renderQuote(data && data.quote);
     if (!events.length) {
-      feed.appendChild(el('p', 'cbk-empty', mode === 'log'
+      var empty = el('p', 'cbk-empty');
+      empty.appendChild(glyph('badge'));
+      empty.appendChild(document.createTextNode(mode === 'log'
         ? 'The log is empty. The first kindness note will land here after it is shared.'
         : 'The board is ready. The first kindness note will show up here after it is shared.'));
+      feed.appendChild(empty);
       return;
     }
     events.forEach(function (event, index) {
-      var node = card(event);
+      var node = card(event, index);
       node.style.animationDelay = (index * 70) + 'ms';
       feed.appendChild(node);
     });
