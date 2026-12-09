@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit a kindness event · Wellbound Hub</title>
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cbk.css">
+</head>
+<body class="cbk-page">
+  <main class="cbk-shell">
+    <a class="cbk-back" href="index.html">← Back to the hub</a>
+    <section class="cbk">
+      <div class="cbk-hero">
+        <div class="cbk-trophy" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#8a5a00" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path stroke-linecap="round" d="M7 6H5a3 3 0 0 0 3 4M17 6h2a3 3 0 0 1-3 4"/></svg>
+        </div>
+        <div>
+          <div class="cbk-kicker">Caught Being Kind</div>
+          <h2>Catch them being kind</h2>
+          <p class="cbk-lead">If you saw something kind, compassionate, supportive, or above and beyond, write it down. A few sentences is perfect.</p>
+        </div>
+      </div>
+
+      <p id="boot" class="cbk-hint">Getting Microsoft sign-in ready…</p>
+      <p id="formError" class="cbk-error" hidden></p>
+
+      <section id="signedOut" hidden>
+        <p class="cbk-lead">Sign in with your Wellbound Microsoft account. Your name comes from that sign-in.</p>
+        <div class="cbk-actions">
+          <button class="cbk-btn" id="signIn" type="button">Sign in with Microsoft</button>
+        </div>
+      </section>
+
+      <form id="signedIn" class="cbk-form" hidden>
+          <label class="cbk-field">You
+            <input id="who" readonly>
+            <span class="cbk-locked">This comes from your sign-in and stays as-is.</span>
+          </label>
+          <div class="cbk-field">Facility
+            <input id="facilitySearch" placeholder="Search facilities" autocomplete="off">
+            <div id="facilityList" class="cbk-hits"></div>
+            <span id="facilityChosen" class="cbk-locked">No facility attached.</span>
+          </div>
+          <label class="cbk-field">What you saw
+            <textarea id="body" required minlength="40" maxlength="4000" placeholder="Who was it, what did they do, and why did it matter? The more of the moment you can share, the more the team can celebrate it."></textarea>
+          </label>
+          <div>
+            <div class="cbk-kicker">Need a spark?</div>
+            <div id="prompts" class="cbk-prompts" style="margin-top:8px"></div>
+          </div>
+          <div class="cbk-actions">
+            <button class="cbk-btn" id="submit" type="submit">Submit</button>
+            <button class="cbk-btn cbk-btn-ghost" id="signOut" type="button">Sign out</button>
+          </div>
+      </form>
+
+      <section id="done" class="cbk-done" hidden>
+        <div class="cbk-kicker">Sent</div>
+        <h2>You caught it</h2>
+        <p class="cbk-lead">Thank you. An administrator will look it over, and once it is shared it will show on the hub.</p>
+        <div class="cbk-actions" style="justify-content:center">
+          <a class="cbk-btn" href="index.html">Back to the board</a>
+        </div>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="kindness.js"></script>
+</body>
+</html>

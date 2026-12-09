@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Wellbound Hub</title>
   <link rel="icon" href="logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cbk.css">
   <script>
     (function(){var t=localStorage.getItem("theme")||(window.matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)})();
   </script>
@@ -727,6 +731,63 @@
 
   <div class="container">
 
+    <section class="cbk" id="cbk-root" data-mode="home">
+      <span class="cbk-spark a" aria-hidden="true"></span>
+      <span class="cbk-spark b" aria-hidden="true"></span>
+      <span class="cbk-spark c" aria-hidden="true"></span>
+      <div class="cbk-hero">
+        <div class="cbk-trophy" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#8a5a00" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path stroke-linecap="round" d="M7 6H5a3 3 0 0 0 3 4M17 6h2a3 3 0 0 1-3 4"/></svg>
+        </div>
+        <div>
+          <div class="cbk-kicker">Nurse recognition</div>
+          <h2>Caught Being Kind</h2>
+          <p class="cbk-lead">A place to notice the kindness, compassion, teamwork, and support that usually goes unseen.</p>
+          <p class="cbk-tag">See it. Celebrate it. Spread it.</p>
+        </div>
+      </div>
+      <div class="cbk-actions">
+        <a class="cbk-btn" href="kindness.html">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg>
+          Submit a kindness event
+        </a>
+        <a class="cbk-btn cbk-btn-ghost" id="cbk-view-all" href="kindness-log.html">View all</a>
+      </div>
+      <div id="cbk-quote"></div>
+      <div id="cbk-feed" class="cbk-feed">
+        <p class="cbk-loading">Loading the latest kindness…</p>
+      </div>
+      <div class="cbk-steps">
+        <div class="cbk-step"><em>1</em><strong>See it</strong><span>A colleague helping, advocating, staying late, or simply being present.</span></div>
+        <div class="cbk-step"><em>2</em><strong>Write it down</strong><span>A short note is enough. Say what you saw and who deserves it.</span></div>
+        <div class="cbk-step"><em>3</em><strong>Celebrate it</strong><span>Shared notes land on this board so kindness is something we notice.</span></div>
+      </div>
+      <details class="cbk-about">
+        <summary>How Caught Being Kind works</summary>
+        <div class="cbk-about-body">
+          <p>In nursing, we spend so much time responding to problems, putting out fires, and caring for everyone else that we don’t always stop to acknowledge the people beside us who make the work better.</p>
+          <p>Caught Being Kind gives our nurses an opportunity to shine a light on one another. If you see something kind, compassionate, supportive, or above and beyond — catch them being kind.</p>
+          <h3>Reflection prompts</h3>
+          <ul>
+            <li>What is one moment of kindness you witnessed today?</li>
+            <li>Who made someone’s day a little easier or brighter?</li>
+            <li>When did you see teamwork at its best?</li>
+            <li>What patient interaction inspired you during your shift?</li>
+            <li>Which colleague deserves recognition for going above and beyond?</li>
+            <li>Who stepped in to help when they didn’t have to?</li>
+            <li>Who made you feel supported during a challenging shift?</li>
+            <li>What act of compassion reminded you why you chose nursing?</li>
+            <li>Who demonstrated exceptional patience, empathy, or understanding?</li>
+            <li>What small gesture made a big difference today?</li>
+          </ul>
+          <h3>Example submissions</h3>
+          <div class="cbk-example">I caught Maria being kind today when she noticed that another nurse was overwhelmed and stepped in to help without being asked. She didn’t just help with the workload — she made her colleague feel supported. That’s teamwork!</div>
+          <div class="cbk-example">I want to recognize James for the way he interacted with a resident who was having a difficult morning. He took the time to listen, reassure them, and make sure they felt heard. It was a beautiful reminder that sometimes our greatest impact is simply being present.</div>
+          <div class="cbk-example">Shout-out to Sarah! She stayed a few extra minutes to make sure the next nurse had everything they needed for a smooth handoff. It was such a small gesture, but it made a huge difference.</div>
+        </div>
+      </details>
+    </section>
+
     <div class="logo-wrap">
       <img src="logo.png" alt="Wellbound">
     </div>
@@ -919,5 +980,6 @@
 
   <script src="links.js"></script>
   <script src="script.js"></script>
+  <script src="cbk-board.js"></script>
 </body>
 </html>
