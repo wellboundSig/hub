@@ -1,18 +1,18 @@
 /* Caught Being Kind. Flat, soft, and quiet — the icons do the cute part. */
 .cbk {
-  --cbk-ink: #ffffff;
-  --cbk-muted: rgba(255, 255, 255, 0.88);
+  --cbk-ink: #241b3a;
+  --cbk-muted: #4c4466;
   --cbk-line: #ece7f2;
   --cbk-violet: #5c43d6;
   --cbk-violet-deep: #4a32b8;
   --cbk-soft: #f3efff;
-  --cbk-field: #5c43d6;
+  --cbk-field: #d9c8ff;
   --cbk-card: #ffffff;
   font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
   position: relative;
   margin: 0 0 28px;
   padding: 22px 18px 18px;
-  color: #fff;
+  color: var(--cbk-ink);
   background: var(--cbk-field);
   border: 0;
   border-radius: 28px;
@@ -49,8 +49,8 @@
   margin-bottom: 6px;
   padding: 4px 10px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.16);
-  color: #fff;
+  background: #fff;
+  color: var(--cbk-violet);
   font-size: 13px;
   font-weight: 600;
 }
@@ -61,7 +61,7 @@
   line-height: 1.05;
   font-weight: 700;
   letter-spacing: -0.03em;
-  color: #fff;
+  color: var(--cbk-ink);
 }
 
 .cbk-lead {
@@ -69,14 +69,14 @@
   font-size: 16px;
   font-weight: 500;
   line-height: 1.45;
-  color: rgba(255, 255, 255, 0.9);
+  color: var(--cbk-muted);
 }
 
 .cbk-tag {
   margin: 6px 0 0;
   font-size: 15px;
   font-weight: 600;
-  color: #ffe38a;
+  color: var(--cbk-violet);
 }
 
 .cbk-actions {
@@ -94,9 +94,9 @@
   min-height: 48px;
   padding: 0 18px;
   border-radius: 16px;
-  border: 2px solid #fff;
-  background: #fff;
-  color: var(--cbk-violet-deep);
+  border: 2px solid var(--cbk-violet-deep);
+  background: var(--cbk-violet);
+  color: #fff;
   font-family: inherit;
   font-size: 16px;
   font-weight: 700;
@@ -106,16 +106,16 @@
 
 .cbk-btn img { width: 22px; height: 22px; object-fit: contain; }
 
-.cbk-btn:hover { background: #f4f0ff; }
+.cbk-btn:hover { background: var(--cbk-violet-deep); }
 .cbk-btn:active { transform: translateY(1px); }
 
 .cbk-btn-ghost {
-  background: transparent;
-  color: #fff;
-  border-color: rgba(255, 255, 255, 0.75);
+  background: #fff;
+  color: var(--cbk-violet-deep);
+  border-color: var(--cbk-violet);
 }
 
-.cbk-btn-ghost:hover { background: rgba(255, 255, 255, 0.12); }
+.cbk-btn-ghost:hover { background: #f6f3ff; }
 
 .cbk-btn[disabled] { opacity: 0.55; cursor: wait; }
 
@@ -297,12 +297,13 @@
 }
 
 .cbk-page {
-  --cbk-field: #5c43d6;
+  --cbk-field: #d9c8ff;
   --cbk-violet: #5c43d6;
+  --cbk-muted: #4c4466;
   margin: 0;
   min-height: 100vh;
   background: var(--cbk-field);
-  color: #fff;
+  color: #241b3a;
   font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
 }
 
@@ -312,7 +313,7 @@
 .cbk-back {
   display: inline-flex;
   margin-bottom: 14px;
-  color: #fff;
+  color: #4a32b8;
   font-weight: 600;
   text-decoration: none;
 }
